@@ -23,6 +23,11 @@ const limiter = rateLimit({
 
 app.use(limiter);
 
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "UP" });
+});
+
+
 // Random rejection reason endpoint
 app.get('/no', (req, res) => {
   const reason = reasons[Math.floor(Math.random() * reasons.length)];

@@ -1,0 +1,16 @@
+[
+  { "text": "Sorry, I already have plans.", "type": "polite" },
+  { "text": "I would love to help, but not right now.", "type": "polite" },
+  { "text": "Thanks for asking, but I have to decline.", "type": "polite" },
+  { "text": "I’m unavailable at the moment, maybe another time.", "type": "polite" },
+
+  { "text": "Nope. Not happening.", "type": "harsh" },
+  { "text": "Absolutely not.", "type": "harsh" },
+  { "text": "Hard no.", "type": "harsh" },
+  { "text": "Not interested.", "type": "harsh" },
+
+  { "text": "My cat said no.", "type": "funny" },
+  { "text": "I asked my future self — still no.", "type": "funny" },
+  { "text": "I checked my calendar. It laughed at me.", "type": "funny" },
+  { "text": "I’m currently allergic to commitments.", "type": "funny" }
+]
